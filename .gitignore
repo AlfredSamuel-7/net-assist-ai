@@ -1,0 +1,18 @@
+# Virtual Environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Chroma vector database
+chroma_db/
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
